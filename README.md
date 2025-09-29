@@ -7,4 +7,4 @@ This is my first project for the freeCodeCamp Responsive Web Design Certificatio
 - Responsive design for desktop and mobile
 
 ## Live Demo
-[View on GitHub Pages](#)
+[View on GitHub Pages](https://wanistagg.github.io/fcc-survey-form/)
